@@ -15,7 +15,7 @@ WEB_URL = PAGES + BASE + '.html'
 ANUNCIE = f'https://mapeandonapratica.com/anuncie/?utm_source=newsletter&utm_medium=email&utm_campaign=edicao-{N}'
 # espaço para anunciantes (mesmo formato do bloco PUBLICIDADE). O número de inscritos é uma afirmação comercial: só altere aqui, com base na contagem real.
 ANUNCIE_AD = dict(rotulo='ESPAÇO PARA ANUNCIANTES · MAPEANDO NA PRÁTICA', titulo='Anuncie aqui',
-                  texto='Nossa newsletter começou agora e já tem mais de 1.000 inscritos: profissionais que buscam melhoria contínua nas empresas todos os dias. Se você quer divulgar seu produto, SaaS ou serviço para esse público, fale com a gente.',
+                  texto='Divulgue seu produto ou serviço para quem trabalha com processos.',
                   cta='Quero anunciar aqui', url=ANUNCIE)
 # respostas por e-mail (abrem o programa de e-mail do leitor)
 _q = urllib.parse.quote
@@ -35,7 +35,7 @@ INSTAGRAM = 'https://www.instagram.com/mapeandonapratica/'
 CLAUDECODE = 'https://mapeandonapratica.com/claudecode/'
 SUGESTAO = f'{RESP}?tipo=sugestao&ed={N}'
 AD = dict(tag='PUBLI', titulo='Domine a modelagem de processos com BPMN',
-          texto='Aprenda a estruturar operações claras, padronizadas e eficientes, sem depender de sistema e sem teoria solta. Do processo confuso ao fluxo que gera controle e melhoria contínua.',
+          texto='Do processo confuso ao fluxo com controle, sem teoria solta.',
           cta='Quero dominar BPMN na prática', url='https://mapeandonapratica.com/modelagemdeprocessos/')
 GRATUITOS = C.get('gratuitos') or [
     dict(tag='IA', nome='Anthropic Academy', desc='Cursos gratuitos e com certificado sobre Claude, Claude Code e agentes, com cadastro só por e-mail. Comece por "Claude 101" ou "Claude Code 101".', url='https://anthropic.skilljar.com/', cta='Ver cursos'),
@@ -189,9 +189,9 @@ def build(web=False, brevo=False):
     pz = tag('Pausa para pensar', '#7C3AED') + h2('🧠 Cenário da semana') + p('**O cenário:** ' + pausa['cenario']) + p('**A pergunta:** ' + pausa['pergunta'])
     for l, t, m in pausa['opts']:
         pz += p(f'**{l})** {t}', INK, 15, 'margin-bottom:4px;') + f'<p style="margin:0 0 12px 0;">{a(mailto(l, m), "Responder " + l)}</p>'
-    pz += p('Clique em A, B ou C para registrar sua resposta numa página rápida, sem precisar de e-mail. Sua resposta pode aparecer, sem identificação, na próxima edição.', MUT, 14) + p('**Nosso palpite de editor:** ' + pausa['palpite'], INK, 15)
+    pz += p('**Nosso palpite de editor:** ' + pausa['palpite'], INK, 15)
     rows.append(section(pz))
-    fe = tag('Ferramenta da semana', '#2563EB') + h2('🔧 ' + ferramenta['nome']) + p('**O que é:** ' + ferramenta['oque']) + f'<p style="margin:0 0 14px 0;">{a(ferramenta["url"], ferramenta["url"])}</p>' + p('**Problema que resolve:** ' + ferramenta['problema']) + p('**Melhor uso:** ' + ferramenta['uso']) + p('**Limitação:** ' + ferramenta['limitacao']) + p('**Exemplo prático:** ' + ferramenta['exemplo'])
+    fe = tag('Ferramenta da semana', '#2563EB') + h2('🔧 ' + ferramenta['nome']) + p('**O que é:** ' + ferramenta['oque']) + f'<p style="margin:0 0 14px 0;">{a(ferramenta["url"], ferramenta["url"])}</p>' + (p('**Problema que resolve:** ' + ferramenta['problema']) if ferramenta['problema'] else '') + p('**Melhor uso:** ' + ferramenta['uso']) + p('**Limitação:** ' + ferramenta['limitacao']) + (p('**Exemplo prático:** ' + ferramenta['exemplo']) if ferramenta['exemplo'] else '')
     rows.append(section(fe))
     # PUBLI do curso
     ad_img = f'<img src="{IMGS["banner-modelagem"]}" alt="{e(AD["titulo"])}" width="544" style="display:block; width:100%; max-width:544px; border-radius:10px; margin:0 0 16px 0;" />' if web and 'banner-modelagem' in IMGS else ''
@@ -203,14 +203,14 @@ def build(web=False, brevo=False):
           f'{btn(AD["url"], AD["cta"] + " →")}</td></tr></table></td></tr></table>')
     rows.append(f'<tr><td style="padding:0 0 16px 0;">{ad}</td></tr>')
     # cursos gratuitos
-    gb = tag('Aprenda sem pagar', '#2563EB') + h2('🎓 Cursos gratuitos para a sua semana') + p('Quatro portas de entrada para estudar sem gastar: uma de IA, uma de BPMN, uma de gestão de processos e uma de automação.', MUT, 15)
+    gb = tag('Aprenda sem pagar', '#2563EB') + h2('🎓 Cursos gratuitos para a sua semana')
     if web and 'banner-gratuitos' in IMGS: gb = f'<img src="{IMGS["banner-gratuitos"]}" alt="Cursos gratuitos" width="544" style="display:block; width:100%; max-width:544px; border-radius:10px; margin:0 0 16px 0;" />' + gb
     cards = ''
-    for g in GRATUITOS:
+    gb += ''.join(f'<p style="margin:0 0 8px 0; {FONT} font-size:15px; color:{INK};"><strong>{e(g["tag"])}</strong>: {a(g["url"], g["nome"])}</p>' for g in GRATUITOS)
+    for g in []:
         cards += (f'<tr><td style="padding:0 0 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#F8F5EE; border-radius:10px;"><tr><td style="padding:16px 18px; border-left:5px solid {TAGCOL.get(g["tag"].upper(), ORANGE)}; border-radius:10px;">'
                   f'{tag(g["tag"])}<p style="margin:0 0 6px 0; {SANS} font-size:17px; font-weight:bold; color:{NAVY};">{e(g["nome"])}</p>'
                   f'<p style="margin:0 0 10px 0; {FONT} font-size:15px; line-height:1.55; color:{INK};">{e(g["desc"])}</p>{a(g["url"], g["cta"] + " →")}</td></tr></table></td></tr>')
-    gb += f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{cards}</table>'
     gb += p('Gratuidade e condições são definidas por cada instituição e podem mudar.', MUT, 13)
     rows.append(section(gb))
     if vagas:
@@ -218,9 +218,9 @@ def build(web=False, brevo=False):
         td = f'style="padding:9px 6px; border-bottom:1px solid {LINE}; vertical-align:top;"'
         tr = ''
         for i, v in enumerate(vagas):
-            tr += f'<tr style="background-color:{"#FFFFFF" if i % 2 == 0 else "#F8F5EE"};"><td {td}><strong>{e(v["cargo"])}</strong></td><td {td}>{e(v["emp"])}</td><td {td}>{e(v["local"])}</td><td {td}>{e(v["pub"])}</td><td {td}>{a(v["url"], "Ver vaga")}</td></tr>'
-        vg = tag('Carreira', '#0F766E') + h2('💼 Oportunidades em Processos') + p('Vagas publicadas nos últimos dias em portais públicos de emprego (Gupy, Vagas.com e LinkedIn); data conforme exibida em cada portal.', MUT, 14)
-        vg += f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse; {SANS} font-size:13px; line-height:1.4; color:{INK};"><tr><th {th}>Cargo</th><th {th}>Empresa</th><th {th}>Local</th><th {th}>Publicada</th><th {th}>Link</th></tr>{tr}</table>'
+            tr += f'<tr style="background-color:{"#FFFFFF" if i % 2 == 0 else "#F8F5EE"};"><td {td}><strong>{e(v["cargo"])}</strong></td><td {td}>{e(v["emp"])}</td><td {td}>{e(v["local"])}</td><td {td}>{a(v["url"], "Ver vaga")}</td></tr>'
+        vg = tag('Carreira', '#0F766E') + h2('💼 Oportunidades em Processos') + p('Páginas da Gupy com candidatura aberta em 29/11/2026.', MUT, 14)
+        vg += f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse; {SANS} font-size:13px; line-height:1.4; color:{INK};"><tr><th {th}>Cargo</th><th {th}>Empresa</th><th {th}>Local</th><th {th}>Link</th></tr>{tr}</table>'
         vg += p('As vagas podem ser encerradas ou alteradas pelas empresas a qualquer momento.', MUT, 13, 'margin-top:12px;')
         rows.append(section(vg))
     anu = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:{NAVY}; border-radius:12px;"><tr><td style="padding:6px 0 0 0; border-top:6px solid {ORANGE}; border-radius:12px;">'
@@ -231,7 +231,7 @@ def build(web=False, brevo=False):
            f'{btn(ANUNCIE_AD["url"], ANUNCIE_AD["cta"] + " →")}</td></tr></table></td></tr></table>')
     rows.append(f'<tr><td style="padding:0 0 16px 0;">{anu}</td></tr>')
     sv = tag('Para guardar', ORANGE) + h2('📚 Conteúdo para salvar') + ''.join(f'<p style="margin:0 0 10px 0; {FONT} font-size:15px; line-height:1.55; color:{INK};"><strong>{e(t)}:</strong> {a(u, n)} — {e(d)}</p>' for t, n, u, d in salvar)
-    rows.append(section(sv))
+    if salvar: rows.append(section(sv))
     rows.append(section(tag('Sua vez', ORANGE) + h2('✍️ Pergunta do leitor') + p(pergunta) + btn(PERGUNTA_MAIL, 'Responder a pergunta →') + p('Sua resposta pode aparecer, sem identificação, na próxima edição.', MUT, 14, 'margin-top:12px;'), '#FFF7ED'))
     fc = h2('Até a próxima') + f'<p style="margin:0 0 14px 0; {FONT} font-size:16px; line-height:1.6; color:{INK};">{linkar(fechamento, " style=\"color:"+ORANGE+"; text-decoration:underline; font-weight:bold;\"")}</p>' + btn(SUGESTAO, 'O que você gostaria de ver aqui? →')
     fc += f'<p style="margin:14px 0 14px 0; {FONT} font-size:15px; color:{INK};">Quero aprender Claude Code na prática? {a(CLAUDECODE, "Conhecer o curso")}.</p>'

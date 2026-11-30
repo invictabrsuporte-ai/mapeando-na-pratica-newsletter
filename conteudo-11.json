@@ -1,7 +1,7 @@
 {
  "numero": "11",
- "data_iso": "2026-12-01",
- "data_pt": "1 de dezembro de 2026",
+ "data_iso": "2026-11-29",
+ "data_pt": "29 de novembro de 2026",
  "tagline_header": "Antes de deixar a IA aprovar, escreva o que ela pode aprovar sozinha e quando um humano decide.",
  "subjects": [
   "Aprovação automática por política: o que a IA pode aprovar sozinha?",
@@ -13,7 +13,7 @@
   "Exercício de 30 minutos: escreva a regra de aprovação antes de automatizar"
  ],
  "SUBJECT_SEND": "Aprovação automática por política: o que a IA pode aprovar sozinha?",
- "abertura": "Entre 23 e 29 de novembro, a Anthropic publicou três mudanças que giram em torno da mesma pergunta de processo: o que a IA pode fazer sozinha e onde um humano precisa decidir. O Claude Approvals aplica uma política de aprovação escrita em arquivo e pode aprovar mudanças de rotina. Os servidores MCP ganharam um recurso para pausar e pedir confirmação antes de ações como gastar ou excluir. E os artefatos do Claude podem virar apps de desktop, com níveis de permissão. Nesta edição: o que cada fonte diz, o que ficou sem resposta, um radar com quatro itens e um exercício de 30 minutos para escrever uma regra de aprovação. Vagas: a coleta automática não conseguiu acessar Gupy, Vagas.com e LinkedIn nesta semana, então não há vagas nesta edição.",
+ "abertura": "A pergunta da semana: **o que a IA pode fazer sozinha e quando um humano decide?** Três novidades da Anthropic giram em torno disso. E tem 7 vagas abertas em processos.",
  "news": [
   {
    "h": "Claude Approvals: uma política de aprovação escrita em arquivo ✅",
@@ -21,14 +21,11 @@
    "src": "Claude (Anthropic), anúncio do Claude Ship",
    "url": "https://claude.com/resources/articles/introducing-claude-ship",
    "p": [
-    "Em 23 de novembro, a Anthropic apresentou o Claude Ship, um conjunto de recursos para pull requests (as propostas de mudança de código). Em beta, o **Claude Approvals** aplica uma política de aprovação escrita em um arquivo do repositório: pode aprovar mudanças de rotina automaticamente ou exigir aprovação humana em certos casos. O texto o descreve como \"a smarter CODEOWNERS file\". O **PR Steward**, também em beta, corrige falhas de testes, conflitos e comentários de revisão, mas **não aprova nem faz merge**.",
-    "**O que o texto diz sobre controle:** administradores ativam por repositório e escolhem o nível de revisão. O Approvals pode ser configurado em modo somente observação antes de passar a valer na proteção de branch. Disponível em planos Team e Enterprise, só para repositórios no GitHub, e não disponível para organizações com Zero Data Retention, configuração HIPAA ou chaves de criptografia gerenciadas pelo cliente. O uso é cobrado por tokens, e administradores podem definir limites de gasto para Code Review e PR Steward. O próprio texto avisa que o sistema usa IA e pode deixar passar bugs ou vulnerabilidades.",
-    "**O que ficou sem resposta:** o texto não traz preço por unidade, métricas de precisão, suporte fora do GitHub nem prazo para o fim do beta. As métricas de PRs mesclados vêm da própria Anthropic e não têm verificação independente.",
-    "**Leitura crítica (conteúdo do fornecedor):** é anúncio de produto. A parte útil para quem não é de engenharia é o desenho: uma regra escrita, um modo de observação antes de valer e um limite de gasto.",
-    "**Leitura nossa (não é afirmação da Anthropic):** qualquer aprovação que você queira automatizar (compra, desconto, reembolso) pede o mesmo desenho: regra escrita, período de teste só observando e lista do que sempre vai para uma pessoa."
+    "O **Claude Approvals** (beta, planos Team e Enterprise, GitHub) aplica uma regra escrita em arquivo: aprova mudanças rotineiras de código ou exige um humano. Dá para testar só observando antes de valer.",
+    "**Para aplicar:** escreva a regra antes de automatizar qualquer aprovação."
    ],
    "tag": "AUTOMAÇÃO",
-   "tldr": "Claude Approvals (beta) aplica política de aprovação escrita em arquivo: aprova mudança de rotina ou exige humano; há modo só observação e limite de gasto.",
+   "tldr": "",
    "curto": "aprovação por política, com modo de observação",
    "capa": "A IA pode aprovar? Só com regra escrita"
   },
@@ -38,14 +35,11 @@
    "src": "Claude (Anthropic)",
    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
    "p": [
-    "Em 24 de novembro, a Anthropic anunciou novidades para servidores MCP (a ligação do Claude com outros sistemas). A **Elicitation** permite que o servidor pause e peça confirmação ou dados ao usuário, por formulário ou link, antes de ações como gastos ou exclusões. As **Tasks** deixam o servidor executar operações demoradas enquanto o Claude continua trabalhando. As **Skills over MCP** permitem que o servidor publique skills junto com suas ferramentas.",
-    "**O que o texto diz sobre disponibilidade:** Tasks e Elicitation estão em disponibilidade geral no Claude e no Claude Code para Pro, Max e Ultra, e seguem para organizações Team e Enterprise. Skills over MCP está em beta público: ativado por padrão em Pro, Max e Ultra, depende de um administrador em Team e aparece como \"Coming soon\" para Enterprise. O envio de arquivos a servidores está \"rolling out soon\".",
-    "**O que ficou sem resposta:** o texto não traz limites de tempo para Tasks nem o comportamento em caso de falha, não informa custos ou cotas, não dá datas para Enterprise e não explica como os arquivos enviados são armazenados e protegidos.",
-    "**Leitura crítica (conteúdo do fornecedor):** a página cita exemplos de empresas parceiras e números de adoção do SDK; são dados da própria Anthropic. O texto também diz que a busca de ferramentas pode reduzir o contexto usado em mais de 85% em configurações com vários servidores, número que o texto não detalha para outros cenários.",
-    "**Leitura nossa (não é afirmação da Anthropic):** a Elicitation transforma a confirmação humana em passo do fluxo. Para processo, a pergunta útil é: quais ações do seu fluxo (gastar, excluir, enviar) deveriam sempre parar para confirmação?"
+    "Com a **Elicitation**, o sistema conectado ao Claude pode parar e pedir confirmação antes de gastar ou excluir. A disponibilidade varia por plano.",
+    "**Para aplicar:** liste as ações do seu fluxo que sempre devem parar para confirmação."
    ],
    "tag": "IA E PROCESSOS",
-   "tldr": "MCP ganha Elicitation (pausa para confirmar antes de gastar ou excluir), Tasks (operações longas) e skills publicadas pelo servidor; disponibilidade varia por plano.",
+   "tldr": "",
    "curto": "MCP: pausa para confirmação antes de gastar ou excluir",
    "capa": "Ação sensível? O fluxo agora pode pausar"
   },
@@ -55,105 +49,78 @@
    "src": "Claude (Anthropic)",
    "url": "https://claude.com/resources/articles/install-as-app",
    "p": [
-    "Em 24 de novembro, a Anthropic anunciou, em beta e com lançamento gradual, o \"Install as app\": um artefato do Claude pode ser instalado como aplicativo em Mac e Windows, com ícone e janela próprios. O app pode usar o Claude e seus conectores e se atualiza quando o artefato é editado.",
-    "**O que o texto diz sobre permissões:** há três níveis: padrão (apenas o que o navegador faria), permissões de aplicativo (janela sempre no topo, atalhos globais, notificações) e acesso total ao computador (executar programas e alterar arquivos). A permissão vale só para a versão atual, e o Claude pede de novo a cada atualização. Acesso total só para apps criados por você ou, em Team e Enterprise, por pessoas da sua organização. No Team vem ativado por padrão, com acesso total desativado. No Enterprise fica desativado até um proprietário ativar. A Anthropic **não revisa** os apps antes da instalação. Organizações prontas para HIPAA e implantações híbridas não podem usar.",
-    "**O que ficou sem resposta:** o texto não informa como os dados do app são tratados e protegidos, como o acesso total é isolado, data de saída do beta nem detalhes dos controles de administrador além dos citados.",
-    "**Leitura crítica (conteúdo do fornecedor):** é documentação de produto. As limitações (sem revisão prévia dos apps, permissão renovada a cada atualização) estão escritas na página e pesam mais para quem tem regras de TI.",
-    "**Leitura nossa (não é afirmação da Anthropic):** ferramenta criada por uma pessoa e instalada na máquina de outras é o caso clássico de ferramenta sem dono. Vale decidir quem cria, quem revisa e quem mantém antes de espalhar."
+    "Em beta, um artefato do Claude pode virar app no Mac e no Windows, com três níveis de permissão. A Anthropic **não revisa** os apps antes da instalação.",
+    "**Para aplicar:** defina quem cria, quem revisa e quem mantém."
    ],
    "tag": "AUTOMAÇÃO",
-   "tldr": "Beta: artefatos do Claude podem virar apps de Mac e Windows, com 3 níveis de permissão renovados a cada atualização; a Anthropic não revisa os apps.",
+   "tldr": "",
    "curto": "apps de desktop: 3 níveis de permissão e sem revisão prévia",
    "capa": "O app que alguém criou já está na máquina de todos?"
   }
  ],
  "radar": [
   [
-   "Segurança de dados",
-   "em 23 de novembro, a Anthropic abriu em beta público o Enterprise Frontier Safeguards, que detecta uso indevido sem retenção de dados (compatível com Zero Data Retention). Segundo o texto, o cliente usa o próprio armazenamento (S3 ou Google Cloud Storage), e não há revisão humana de operadores. Elegibilidade e preço não são informados.",
+   "Dados",
+   "salvaguardas da Anthropic para empresas, compatíveis com retenção zero, em beta público.",
    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
   ],
   [
    "Claude Code",
-   "a versão 2.1.332 (25 de novembro) mostra skills de servidores MCP no menu / (beta) e traz um novo hook, o PreSkillShellCommand, que pode recusar os comandos de shell inline de uma skill. A página mostra só dia e mês; o ano vem da pesquisa interna.",
+   "a versão 2.1.332 traz um hook que pode recusar comandos de shell de uma skill.",
    "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
   ],
   [
-   "Arquivos e apps conectados",
-   "em 24 de novembro, as notas do app Claude registram, em beta, que o Claude pode enviar um arquivo a um app conectado ou salvar um arquivo que o app oferece. Pro, Max e Ultra com lançamento gradual; em Team e Enterprise só quando um owner ativa.",
-   "https://support.claude.com/en/articles/12138966-release-notes"
-  ],
-  [
    "Modelos",
-   "a pesquisa interna registra, a partir das notas da API de 23 de novembro, que a Anthropic anunciou a descontinuação do Claude Opus 4.5 em 22 de janeiro de 2027. Quem tem fluxo dependente desse modelo precisa de plano de migração. Link não aberto; fato conforme pesquisa interna.",
+   "o Claude Opus 4.5 será descontinuado em 22/01/2027. Planeje a migração.",
    "https://platform.claude.com/docs/en/release-notes/api"
   ]
  ],
  "aplique": {
   "title": "Escreva a regra de aprovação antes de automatizar",
-  "problema": "uma aprovação recorrente (compra pequena, desconto, reembolso, mudança de cadastro) que alguém quer passar para uma ferramenta ou para a IA sem ter escrito quando pode aprovar sozinha e quando precisa de uma pessoa.",
+  "problema": "aprovações automatizadas sem regra escrita.",
   "passos": [
-    "Escolha UMA aprovação recorrente e liste os últimos 20 casos reais: valor, quem pediu, quem aprovou e se houve ressalva. Separe os que foram aprovados sem nenhuma pergunta.",
-    "Escreva a regra em duas listas: 'aprova sozinho' (condições objetivas, como valor até X e fornecedor cadastrado) e 'sempre vai para uma pessoa' (exceções, valor acima, primeira vez, dado sensível). Defina quem é a pessoa e em quanto tempo responde.",
-    "Rode a regra só observando: aplique-a aos próximos casos sem aprovar nada, compare com a decisão humana por duas semanas e ajuste. Defina também um limite (de valor ou de volume) e quem revisa a regra."
+   "Pegue uma aprovação recorrente e revise os últimos 20 casos.",
+   "Escreva duas listas: o que aprova sozinho e o que vai para uma pessoa.",
+   "Teste por duas semanas só observando e ajuste."
   ],
-  "ferramenta": "uma tabela de uma página com as colunas: Aprovação / Condição para aprovar sozinho / Exceções que vão para humano / Responsável / Prazo de resposta / Limite / Data de revisão.",
-  "duracao": "30 minutos para escrever a regra, mais duas semanas de observação.",
-  "resultado": "uma regra de aprovação escrita, testada em casos reais, com dono, limite e data de revisão definidos."
+  "ferramenta": "uma tabela de uma página.",
+  "duracao": "30 minutos, mais duas semanas de teste.",
+  "resultado": "regra com dono, limite e data de revisão."
  },
  "pausa": {
-  "cenario": "você escreveu a regra de aprovação de reembolsos e, no teste de observação, ela concordou com a decisão humana em 18 de 20 casos. Nos 2 que divergiram, a regra aprovaria algo que a equipe recusou.",
+  "cenario": "sua regra concordou com o humano em 18 de 20 reembolsos. Nos outros 2, aprovaria o que a equipe recusou.",
   "pergunta": "o que você faz primeiro?",
   "opts": [
    [
     "A",
-    "Ativar a aprovação automática, porque 18 de 20 é um bom resultado.",
+    "Ativa a automação.",
     "Ativar já"
    ],
    [
     "B",
-    "Entender por que os 2 casos divergiram e transformar o motivo em exceção que vai para humano.",
+    "Entende os 2 casos e cria a exceção.",
     "Ver as exceções"
    ],
    [
     "C",
-    "Descartar a regra, porque errou duas vezes.",
+    "Descarta a regra.",
     "Descartar"
    ]
   ],
-  "palpite": "B. Os casos de divergência mostram a exceção que faltava na regra. A ignora que o erro está justamente nos casos de maior risco, e C joga fora uma regra que acertou a maior parte."
+  "palpite": "B. É nos casos divergentes que está o risco."
  },
  "ferramenta": {
   "nome": "Mermaid (diagramas a partir de texto)",
   "url": "https://github.com/mermaid-js/mermaid",
-  "oque": "biblioteca de código aberto (licença MIT) que cria diagramas a partir de texto, incluindo fluxogramas. O README cita um editor online, o Mermaid Live Editor, que permite criar e visualizar diagramas sem instalar nada.",
-  "problema": "regras de aprovação descritas só em texto corrido, difíceis de revisar e de comparar entre versões.",
-  "uso": "escrever o fluxo da regra do exercício em texto (início, pergunta 'cabe na regra?', caminho de aprovação automática, caminho para humano), ver o diagrama no editor online e guardar o texto junto da regra.",
-  "limitacao": "o foco é desenhar e documentar, não executar o processo. A sintaxe tem curva de aprendizado para quem nunca escreveu em texto. O link foi aberto por WebFetch, mas não pôde ser conferido com curl nesta rotina.",
-  "exemplo": "uma analista de compras escreve em 10 linhas o fluxo 'valor até X aprova sozinho, acima vai para o gerente' e leva o diagrama para a reunião de validação."
+  "oque": "cria fluxogramas a partir de texto. Gratuita e de código aberto.",
+  "problema": "",
+  "uso": "desenhar a regra de aprovação e guardar o texto junto dela.",
+  "limitacao": "desenha, mas não executa o processo.",
+  "exemplo": ""
  },
- "salvar": [
-  [
-   "Ferramenta",
-   "Mermaid (mermaid-js)",
-   "https://github.com/mermaid-js/mermaid",
-   "para desenhar a regra de aprovação do exercício a partir de texto."
-  ],
-  [
-   "Anúncio",
-   "Claude Ship (Claude Approvals)",
-   "https://claude.com/resources/articles/introducing-claude-ship",
-   "para ver como uma política de aprovação em arquivo, modo de observação e limite de gasto são descritos."
-  ],
-  [
-   "Anúncio",
-   "MCP: Elicitation, Tasks e Skills over MCP",
-   "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "para conferir a disponibilidade por plano antes de planejar um fluxo com confirmação."
-  ]
- ],
- "pergunta": "Qual aprovação na sua área hoje depende de uma pessoa dizer 'sim' quase sempre? E que condição objetiva faria você confiar em aprová-la sozinho?",
- "fechamento": "Se algo aqui foi útil, responda com sua opinião ou encaminhe para alguém que está desenhando uma regra de aprovação agora. E se tem um tema, ferramenta ou tipo de vaga que você quer ver por aqui, é só contar.",
+ "salvar": [],
+ "pergunta": "Qual aprovação na sua área quase sempre recebe um \"sim\"?",
+ "fechamento": "Foi útil? responda com sua opinião ou encaminhe para alguém.",
  "pend": [
   "Notícias vêm da pesquisa diária do projeto (Invicta-OS, 23/11 a 29/11). Abertos nesta rotina e conferidos: anúncio do Claude Ship, post de MCP (Elicitation, Tasks e Skills), página de Install as app, página do Enterprise Frontier Safeguards, release v2.1.332 do Claude Code e notas do app Claude (24/11).",
   "Nenhuma das três notícias principais usa citação literal além de \"a smarter CODEOWNERS file\", presente no texto aberto do anúncio do Claude Ship. Números citados (US$ 10.000 em créditos, 85%) não entraram no texto, exceto o 85% da busca de ferramentas, atribuído à Anthropic.",

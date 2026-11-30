@@ -310,18 +310,18 @@ def build_web(ctx):
     # --- vagas
     if g['vagas']:
         ids.append(('vagas', 'CARREIRA', f'{len(g["vagas"])} vagas em processos'))
-        jb = ''.join(f'<li><div><strong>{e(v["cargo"])}</strong><span>{e(v["emp"])} · {e(v["local"])} · publicada em {e(v["pub"])}</span></div><a href="{e(v["url"], quote=True)}" aria-label="Ver vaga: {e(v["cargo"])}, {e(v["emp"])}">Ver vaga →</a></li>' for v in g['vagas'])
+        jb = ''.join(f'<li><div><strong>{e(v["cargo"])}</strong><span>{e(v["emp"])} · {e(v["local"])} · {e(v["pub"])}</span></div><a href="{e(v["url"], quote=True)}" aria-label="Ver vaga: {e(v["cargo"])}, {e(v["emp"])}">Ver vaga →</a></li>' for v in g['vagas'])
         parts.append(f'<section class="s" id="vagas"><div class="wrap"><p class="eyebrow" style="color:#0F766E">Carreira</p><h2 class="t sm">Oportunidades em Processos</h2>'
-                     f'<p class="note">Vagas publicadas nos últimos dias em portais públicos de emprego (Gupy, Vagas.com e LinkedIn); data conforme exibida em cada portal.</p><ul class="jobs">{jb}</ul>'
+                     f'<p class="note">Páginas da Gupy com candidatura aberta na data indicada.</p><ul class="jobs">{jb}</ul>'
                      f'<p class="note" style="margin-top:14px">As vagas podem ser encerradas ou alteradas pelas empresas a qualquer momento.</p></div></section>')
     # --- anuncie aqui (mesmo formato da publicidade)
     AA = g['ANUNCIE_AD']
     parts.append(f'<section class="s"><div class="wide"><div class="ad"><div class="bd"><p class="eyebrow">{e(AA["rotulo"])}</p><h2>{e(AA["titulo"])}</h2><p>{e(AA["texto"])}</p>'
                  f'<a class="btn" href="{e(AA["url"], quote=True)}">{e(AA["cta"])} →</a></div></div></div></section>')
     # --- salvar
-    ids.append(('salvar', 'GUARDAR', 'conteúdo para salvar'))
+    if g['salvar']: ids.append(('salvar', 'GUARDAR', 'conteúdo para salvar'))
     sv = ''.join(f'<li><b>{e(t)}</b><a href="{e(u, quote=True)}">{e(n)}</a> — {e(d)}</li>' for t, n, u, d in g['salvar'])
-    parts.append(f'<section class="s" id="salvar"><div class="wrap"><p class="eyebrow" style="color:var(--orange)">Para guardar</p><h2 class="t sm">Conteúdo para salvar</h2><ul class="save">{sv}</ul></div></section>')
+    if g['salvar']: parts.append(f'<section class="s" id="salvar"><div class="wrap"><p class="eyebrow" style="color:var(--orange)">Para guardar</p><h2 class="t sm">Conteúdo para salvar</h2><ul class="save">{sv}</ul></div></section>')
     # --- encerramento
     parts.append(f'<section class="s close" id="fim"><div class="wrap"><p class="eyebrow" style="color:var(--orange)">Sua vez</p><h2 class="t sm">Pergunta do leitor</h2><p>{e(g["pergunta"])}</p>'
                  f'<p><a class="btn pri" href="{e(g["PERGUNTA_MAIL"], quote=True)}">Responder a pergunta →</a></p><p class="note">Sua resposta pode aparecer, sem identificação, na próxima edição.</p>'
