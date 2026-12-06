@@ -1,0 +1,137 @@
+{
+ "numero": "12",
+ "data_iso": "2026-12-08",
+ "data_pt": "8 de dezembro de 2026",
+ "tagline_header": "Antes de acreditar no ganho de tempo, meça o seu processo. O número do fornecedor não é o seu.",
+ "subjects": [
+  "46,7% de tempo economizado? Teste com os seus dados",
+  "Claude projects, estudo da IDC e mapa de desperdício",
+  "Antes de automatizar, mapeie onde o tempo se perde"
+ ],
+ "preheaders": [
+  "Projetos paralelos no Claude, um estudo patrocinado e uma skill de mapeamento de processo.",
+  "Exercício de 30 minutos: meça o tempo de um processo antes de mudar qualquer coisa"
+ ],
+ "SUBJECT_SEND": "46,7% de tempo economizado? Teste com os seus dados",
+ "abertura": "A pergunta da semana: **o ganho de tempo que o fornecedor promete aparece no seu processo?** Três notícias giram em torno disso: projetos paralelos no Claude, um estudo patrocinado pela Anthropic e uma skill que mapeia desperdício. Vagas: nesta edição não consegui coletar vagas verificadas, então não publicamos nenhuma.",
+ "news": [
+  {
+   "h": "Claude projects (beta): um chat coordena várias tarefas em paralelo 🧩",
+   "date": "30 de novembro de 2026",
+   "src": "Claude (Anthropic), página de anúncio",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "p": [
+    "Em beta nos planos Team e Enterprise, cada projeto novo tem um chat coordenador. Cada pedido vira uma thread, e as threads rodam em paralelo, com a memória do projeto. Segundo a página, o projeto consome o limite do plano mais rápido que um chat comum.",
+    "Não está disponível para organizações com retenção zero de dados, por exemplo. Em organizações Team elegíveis, os projetos são ativados por padrão em 9 de dezembro, a menos que um Owner mantenha desativado. No Enterprise, ficam desligados até um Owner ligar.",
+    "**Leitura nossa:** trabalho em paralelo sem dono definido vira retrabalho em paralelo. **Para aplicar:** antes de ligar, defina quem é dono de cada projeto e quem revisa o que as threads entregam."
+   ],
+   "tag": "IA E PROCESSOS",
+   "tldr": "",
+   "curto": "projetos paralelos no Claude; ativação padrão em 9/12 no Team",
+   "capa": "Projetos paralelos ligam sozinhos em 9/12"
+  },
+  {
+   "h": "Estudo da IDC: 46,7% de tempo economizado, com quatro empresas e um patrocinador 📊",
+   "date": "3 de dezembro de 2026",
+   "src": "Claude (Anthropic), resumo do estudo da IDC",
+   "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+   "p": [
+    "O estudo, feito pela IDC e **patrocinado pela Anthropic**, ouviu líderes de engenharia de quatro organizações dos EUA e estimou **46,7% de economia média de tempo** de desenvolvedores, ou 18,7 horas por semana de 40. O valor estimado é de US$ 49,6 milhões por organização por ano, em valor de tempo da equipe.",
+    "**Leitura crítica (conteúdo de fornecedor):** são quatro empresas, os dados vêm de entrevistas e estimativas, e o texto não explica como o percentual foi calculado. Valor de tempo também não é economia de caixa. A própria página recomenda testar as premissas com dados próprios.",
+    "**Para aplicar:** meça o tempo do ciclo do seu processo antes e depois, com a mesma régua."
+   ],
+   "tag": "INDICADORES",
+   "tldr": "",
+   "curto": "estudo patrocinado, 4 empresas, 46,7% estimado",
+   "capa": "46,7% de tempo salvo. Com quantas empresas?"
+  },
+  {
+   "h": "Uma skill para mapear onde o processo perde tempo 🔎",
+   "date": "6 de dezembro de 2026 (página do repositório consultada nesta data)",
+   "src": "GitHub, anthropics/knowledge-work-plugins, skill process-optimization",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-optimization/SKILL.md",
+   "p": [
+    "A skill segue quatro etapas: mapear o estado atual (passos, decisões, handoffs, responsável e tempo), identificar desperdício, desenhar o estado futuro e medir o impacto. Classifica desperdício em espera, retrabalho, handoffs, superprocessamento e trabalho manual, e entrega uma comparação antes/depois com plano de implementação.",
+    "A página **não traz exemplo numérico** nem caso real de empresa. **Leitura nossa:** é uma estrutura de análise parecida com o que já se faz em Lean; o valor está em ganhar um primeiro rascunho rápido, que precisa ser validado por quem executa o processo.",
+    "**Para aplicar:** descreva um processo real etapa por etapa e compare o rascunho com a visão de quem faz o trabalho."
+   ],
+   "tag": "LEAN",
+   "tldr": "",
+   "curto": "skill mapeia desperdício; sem exemplo numérico na fonte",
+   "capa": "A IA mapeia o desperdício. Quem valida?"
+  }
+ ],
+ "radar": [
+  [
+   "Claude Code",
+   "a v2.1.333 (30/11) passou a devolver o código spend_limit_reached no erro 429 quando o limite de gasto do usuário é atingido.",
+   "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+  ],
+  [
+   "Risco",
+   "a skill risk-assessment usa matriz de probabilidade x impacto e gera registro de riscos com mitigação, responsável e status.",
+   "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/risk-assessment/SKILL.md"
+  ],
+  [
+   "Dados",
+   "a skill explore-data faz um raio-x de tabela ou arquivo: nulos, duplicatas e valores suspeitos, antes de qualquer análise.",
+   "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/explore-data/SKILL.md"
+  ]
+ ],
+ "aplique": {
+  "title": "Meça o tempo de um processo antes de mudar qualquer coisa",
+  "problema": "ganho de tempo prometido sem linha de base.",
+  "passos": [
+   "Escolha um processo recorrente e anote o tempo de ciclo dos últimos 20 casos, do pedido à conclusão.",
+   "Marque em cada caso onde houve espera, retrabalho e handoff.",
+   "Depois da mudança, meça os 20 casos seguintes com a mesma régua e compare."
+  ],
+  "ferramenta": "uma planilha com uma linha por caso.",
+  "duracao": "30 minutos para montar a linha de base.",
+  "resultado": "um número seu, e não do fornecedor, para decidir se a mudança vale."
+ },
+ "pausa": {
+  "cenario": "um fornecedor promete 40% menos tempo no seu processo. Você nunca mediu o tempo atual.",
+  "pergunta": "o que você faz primeiro?",
+  "opts": [
+   [
+    "A",
+    "Contrata e mede depois.",
+    "Contratar já"
+   ],
+   [
+    "B",
+    "Mede 20 casos atuais e depois testa.",
+    "Medir antes"
+   ],
+   [
+    "C",
+    "Ignora a proposta.",
+    "Ignorar"
+   ]
+  ],
+  "palpite": "B. Sem linha de base, nenhum percentual pode ser conferido."
+ },
+ "ferramenta": {
+  "nome": "knowledge-work-plugins (skills para áreas de negócio)",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "oque": "repositório da Anthropic com skills por área (operações, finanças, RH, dados). Gratuito, licença MIT conforme a pesquisa interna.",
+  "problema": "",
+  "uso": "ler as instruções de uma skill e adaptar a checklist ao seu processo, mesmo sem usar o Claude.",
+  "limitacao": "são instruções genéricas, sem caso real; exigem adaptação e revisão humana.",
+  "exemplo": ""
+ },
+ "salvar": [],
+ "pergunta": "Qual processo seu você gostaria de medir, mas nunca teve a linha de base?",
+ "fechamento": "Foi útil? responda com sua opinião ou encaminhe para alguém.",
+ "pend": [
+  "Notícias vêm da pesquisa diária do Invicta-OS (30/11 a 06/12). Abertos por WebFetch e conferidos: página de Claude projects (30/11), página do estudo da IDC (03/12), SKILL.md de process-optimization, release v2.1.333, SKILL.md de risk-assessment e de explore-data.",
+  "Nenhuma citação literal em aspas foi usada.",
+  "A skill process-optimization não mostra data de publicação na página; a data exibida é a da consulta. Licença MIT do repositório conforme pesquisa interna; não conferida nesta rotina.",
+  "Release v2.1.333: a página mostra dia e mês (30/11); o ano vem da pesquisa interna.",
+  "Estudo da IDC: conteúdo de fornecedor, tratado como leitura crítica; o relatório completo da IDC não foi aberto.",
+  "Ferramenta: github.com abriu por WebFetch, mas curl é bloqueado (403 do proxy) nesta rede, então o status 200 não foi conferido por curl.",
+  "Vagas: a coleta falhou (Gupy, Vagas.com e LinkedIn bloqueados pela rede desta sessão, 0 vagas) e o vagas.json do repo tinha mais de 40 horas. Edição sem seção de vagas. Se o GitHub Actions coletar vagas até terça, regerar a edição.",
+  "Semana sem novidade oficial relevante da Anthropic em anthropic.com/news (só comunicados de criptografia); pesquisa interna sem acesso a imprensa de negócios. Sem pauta datada de BPM/Lean nesta edição e nenhuma busca externa foi feita. As 'leituras nossas' são interpretação editorial. Não existe link público de inscrição."
+ ]
+}
