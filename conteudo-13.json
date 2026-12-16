@@ -13,7 +13,7 @@
   "Exercício de 20 minutos: liste o que um agente pode fazer sozinho e o que exige aprovação"
  ],
  "SUBJECT_SEND": "Agente que age sozinho: quem aprova o quê?",
- "abertura": "A pergunta da semana: **se um agente de IA passa a agir no seu processo, quem aprova, quem responde e o que fica registrado?** Três notícias giram em torno disso: um plugin que escreve no livro contábil, um agente que age sem esperar pedido e um padrão para dar identidade própria a agentes. Vagas: nesta edição não consegui coletar vagas verificadas, então não publicamos nenhuma.",
+ "abertura": "A pergunta da semana: **se um agente de IA passa a agir no seu processo, quem aprova, quem responde e o que fica registrado?** Três notícias giram em torno disso: um plugin que escreve no livro contábil, um agente que age sem esperar pedido e um padrão para dar identidade própria a agentes.",
  "news": [
   {
    "h": "QuickBooks no Claude: o agente passa a escrever no livro contábil 📒",
@@ -79,7 +79,7 @@
   ],
   [
    "Descontinuação",
-   "o Dispatch, do Claude Cowork, foi desativado em 11/12; quem usava precisa rever o fluxo que dependia dele.",
+   "o Dispatch, do Claude Cowork, foi descontinuado (aviso publicado em 11/12); quem usava precisa rever o fluxo que dependia dele.",
    "https://claude.com/changelog/dispatch-is-now-retired"
   ]
  ],
@@ -87,9 +87,9 @@
   "title": "Defina o que um agente pode fazer sozinho",
   "problema": "automação liberada sem regra de aprovação, dono e registro.",
   "passos": [
-    "Liste as ações que o agente poderia fazer no processo (ler, rascunhar, enviar, lançar, excluir).",
-    "Classifique cada ação: faz sozinho, faz com aprovação ou nunca faz. Ações que movem dinheiro ou apagam dados começam em aprovação.",
-    "Para cada ação, defina quem aprova e onde fica o registro (ID, data, responsável)."
+   "Liste as ações que o agente poderia fazer no processo (ler, rascunhar, enviar, lançar, excluir).",
+   "Classifique cada ação: faz sozinho, faz com aprovação ou nunca faz. Ações que movem dinheiro ou apagam dados começam em aprovação.",
+   "Para cada ação, defina quem aprova e onde fica o registro (ID, data, responsável)."
   ],
   "ferramenta": "uma tabela de três colunas: ação, nível de autonomia, responsável.",
   "duracao": "20 minutos para um processo.",
@@ -136,7 +136,7 @@
   "Ferramenta: github.com abriu por WebFetch, mas curl devolve 403 do proxy nesta rede, então o status 200 não foi conferido por curl.",
   "QuickBooks e Duet: conteúdo de fornecedor, tratado como leitura crítica; números de uso não são de resultado.",
   "WAG: rascunho de IETF, não é padrão final.",
-  "Vagas: a coleta falhou (Gupy, Vagas.com e LinkedIn bloqueados pela rede desta sessão, 0 vagas) e o vagas.json do repo tinha mais de 40 horas. Edição sem seção de vagas. Se o GitHub Actions coletar vagas até terça, regerar a edição.",
-  "Sem pauta datada de BPM/Lean e sem eventos futuros nesta semana; pesquisa interna sem imprensa de negócios. As 'leituras nossas' são interpretação editorial. Não existe link público de inscrição."
+  "Sem pauta datada de BPM/Lean e sem eventos futuros nesta semana; pesquisa interna sem imprensa de negócios. As 'leituras nossas' são interpretação editorial. Não existe link público de inscrição.",
+  "Vagas: 4 vagas da Gupy, página de cada uma conferida em 16/12/2026 com candidatura aberta; data de publicação não exibida."
  ]
 }
