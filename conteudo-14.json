@@ -1,0 +1,141 @@
+{
+ "numero": "14",
+ "data_iso": "2026-12-22",
+ "data_pt": "22 de dezembro de 2026",
+ "tagline_header": "Planilha, quadro e painel dentro do chat: antes de adotar, defina quem é dono do dado.",
+ "subjects": [
+  "Planilha, quadro e painel no Claude: o que muda",
+  "Claude Sheets, Whiteboards e Data saem da beta",
+  "Antes de montar o painel, registre os riscos"
+ ],
+ "preheaders": [
+  "Três ferramentas de trabalho saíram da beta: o que cada uma exige do seu processo.",
+  "Exercício de 20 minutos: monte um registro de riscos do seu processo"
+ ],
+ "SUBJECT_SEND": "Planilha, quadro e painel no Claude: o que muda",
+ "abertura": "A pergunta da semana: **se planilha, quadro de equipe e painel passam a ser montados dentro do chat, quem é dono do dado e quem valida o resultado?** Três lançamentos de 17/12 giram em torno disso. Nesta edição não há vagas: a coleta automática não alcançou as fontes (0 vagas).",
+ "news": [
+  {
+   "h": "Claude Sheets sai da beta: a planilha nasce do pedido 📊",
+   "date": "17 de dezembro de 2026",
+   "src": "Claude (Anthropic), changelog",
+   "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+   "p": [
+    "O Claude Sheets está em disponibilidade geral. Você pede um controle, um orçamento ou um modelo financeiro no chat e o Claude gera uma planilha com abas e fórmulas, que você, sua equipe e o Claude editam juntos. Segundo a página, também há planilhas conectadas (atualização com um clique a partir de um conector), tabelas dinâmicas e planilhas maiores.",
+    "A implantação começa em todos os planos, incluindo o gratuito. Nos planos Enterprise, o recurso passa a vir ativado por padrão em 6 de janeiro, para organizações elegíveis que não escolheram uma configuração. A página não traz limites de tamanho nem métricas de desempenho.",
+    "**Leitura crítica (conteúdo de fornecedor):** a página descreve o que o recurso faz, não quanto erro ou tempo ele evita. **Para aplicar:** antes de usar uma planilha gerada em decisão, defina quem confere as fórmulas e onde fica a versão oficial."
+   ],
+   "tag": "AUTOMAÇÃO",
+   "tldr": "",
+   "curto": "planilha gerada por pedido; todos os planos; Enterprise ativa em 6/1",
+   "capa": "A planilha agora nasce do pedido. Quem confere?"
+  },
+  {
+   "h": "Claude Whiteboards sai da beta: quadro de equipe com o Claude 🧩",
+   "date": "17 de dezembro de 2026",
+   "src": "Claude (Anthropic), changelog",
+   "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+   "p": [
+    "O Whiteboards é um quadro compartilhado onde a equipe faz brainstorming com o Claude. Segundo a página, o Claude pode mapear um plano, agrupar as anotações de todos por tema e transformar o quadro em documento ou apresentação. A beta começou em novembro.",
+    "Está disponível nos planos Free, Pro, Max, Ultra, Team e Enterprise. Nos planos Team já vem ativado; nos Enterprise passa a ser ativado por padrão em 6 de janeiro. No plano Free, os quadros não podem ser compartilhados por link ou convite.",
+    "**Leitura nossa:** agrupar anotações por tema ajuda na fase de levantamento de um processo, mas o mapa que importa continua sendo o validado por quem executa. **Para aplicar:** use o quadro para reunir problemas citados pela equipe e leve o resultado para validação com quem opera."
+   ],
+   "tag": "IA E PROCESSOS",
+   "tldr": "",
+   "curto": "quadro compartilhado com o Claude; Free a Enterprise",
+   "capa": "Quadro da equipe agrupado pelo Claude. E a validação?"
+  },
+  {
+   "h": "Claude Data: consultas certificadas e compartilhamento ao vivo saem da beta 📈",
+   "date": "17 de dezembro de 2026",
+   "src": "Claude (Anthropic), changelog",
+   "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+   "p": [
+    "Com as **consultas certificadas**, a equipe de dados aprova consultas oficiais para que novos painéis as reutilizem, e os gráficos feitos com elas recebem um selo. No **compartilhamento ao vivo**, quem abre um painel compartilhado vê os resultados das conexões do painel, mesmo sem acesso à fonte de dados, só para as consultas que o painel usa.",
+    "Os recursos valem para os planos Team e Enterprise e exigem um conector de dados, como data warehouse ou CRM. No Team ambos vêm ativados por padrão; no Enterprise, as consultas certificadas passam a ser ativadas por padrão em 6 de janeiro de 2027 para a maioria das organizações, e o compartilhamento ao vivo continua desativado por padrão. Administradores controlam os dois separadamente.",
+    "**Leitura nossa:** a consulta certificada é, na prática, uma definição oficial de indicador, o que combina com a pergunta de sempre: qual é a fonte única do número. **Para aplicar:** antes de ligar o compartilhamento ao vivo, decida quais indicadores terão definição oficial e quem os aprova."
+   ],
+   "tag": "INDICADORES",
+   "tldr": "",
+   "curto": "consulta certificada com selo; Team e Enterprise; exige conector",
+   "capa": "Indicador com selo de oficial. Quem aprova?"
+  }
+ ],
+ "radar": [
+  [
+   "Contas",
+   "desde 16/12, em beta nos planos Free, Pro e Max, dá para conectar mais de uma conta Gmail, Agenda ou Drive ao Claude e pesquisar todas num único chat; a página não menciona Team e Enterprise.",
+   "https://claude.com/changelog/connect-multiple-google-accounts"
+  ],
+  [
+   "Riscos",
+   "a skill risk-assessment do repositório anthropics/knowledge-work-plugins organiza um registro de riscos em seis categorias, com matriz de probabilidade x impacto, mitigação, responsável e status.",
+   "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/risk-assessment/SKILL.md"
+  ],
+  [
+   "Controles",
+   "a skill sox-testing, do mesmo repositório, monta matriz de controles, seleção de amostra e avaliação de deficiência para teste de controle interno (conforme pesquisa interna; página não aberta).",
+   "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/finance/skills/sox-testing/SKILL.md"
+  ],
+  [
+   "Relatórios",
+   "a skill status-report gera relatório de status semanal, mensal ou trimestral com métricas, riscos e decisões pendentes (conforme pesquisa interna; página não aberta).",
+   "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/operations/skills/status-report/SKILL.md"
+  ]
+ ],
+ "aplique": {
+  "title": "Monte um registro de riscos do seu processo",
+  "problema": "mudança ou automação entra no processo sem lista de riscos, dono e plano de mitigação.",
+  "passos": [
+    "Liste o que pode dar errado no processo, por categoria: operacional, financeiro, compliance, estratégico, reputacional e segurança.",
+    "Para cada risco, classifique probabilidade e impacto (alta, média, baixa) e calcule o nível pela matriz.",
+    "Defina mitigação, responsável e status (aberto, mitigado, aceito, fechado) e revise o registro a cada ciclo."
+  ],
+  "ferramenta": "uma planilha com as colunas: risco, categoria, probabilidade, impacto, nível, mitigação, responsável, status.",
+  "duracao": "20 minutos para um processo.",
+  "resultado": "um registro priorizado que mostra por onde começar."
+ },
+ "pausa": {
+  "cenario": "o time gerou um painel com uma ferramenta de IA e dois números do mesmo indicador aparecem diferentes em duas áreas.",
+  "pergunta": "o que você faz primeiro?",
+  "opts": [
+   [
+    "A",
+    "Usa o número que parece mais favorável.",
+    "Escolher um"
+   ],
+   [
+    "B",
+    "Define a fonte oficial do indicador e quem aprova a consulta.",
+    "Fonte oficial"
+   ],
+   [
+    "C",
+    "Abandona o painel.",
+    "Abandonar"
+   ]
+  ],
+  "palpite": "B. Sem definição oficial do indicador, o painel só multiplica a discordância."
+ },
+ "ferramenta": {
+  "nome": "skill risk-assessment (anthropics/knowledge-work-plugins)",
+  "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/risk-assessment/SKILL.md",
+  "oque": "instrução pública (SKILL.md) que orienta um assistente de IA a identificar riscos, avaliar probabilidade e impacto e montar um registro priorizado com mitigação e responsável. Gratuita para ler; a licença do repositório não foi confirmada.",
+  "problema": "",
+  "uso": "rodar com um processo real e comparar o registro gerado com o que a equipe já conhece.",
+  "limitacao": "o registro gerado é ponto de partida: probabilidade e impacto precisam ser validados por quem opera o processo.",
+  "exemplo": ""
+ },
+ "salvar": [],
+ "pergunta": "Qual indicador da sua área hoje tem mais de uma versão do número, e quem deveria decidir qual vale?",
+ "fechamento": "Foi útil? responda com sua opinião ou encaminhe para alguém.",
+ "pend": [
+  "Notícias vêm da pesquisa diária do Invicta-OS (14 a 20/12). Abertos por WebFetch e conferidos: changelogs do Claude Sheets, Whiteboards, Claude Data (17/12) e Conexão de múltiplas contas Google (16/12), e a skill risk-assessment.",
+  "Nenhuma citação literal em aspas foi usada.",
+  "Itens de radar sox-testing e status-report: link não aberto; fato conforme pesquisa interna.",
+  "Ferramenta: a página no github.com abriu por WebFetch, mas curl devolve 403 do proxy nesta rede, então o status 200 não foi conferido por curl. A licença do repositório não aparece na página aberta (a pesquisa interna indica Apache 2.0, não confirmado).",
+  "Vagas: 0. A coleta (Gupy, Vagas.com e LinkedIn) falhou por bloqueio de rede do ambiente e o vagas.json do repo tinha 4 dias; nenhuma vaga foi inventada.",
+  "Sheets, Whiteboards e Claude Data: conteúdo de fornecedor, tratado como leitura crítica; a página não traz métricas de resultado.",
+  "Sem pauta datada de BPM/Lean e sem eventos futuros nesta semana; a pesquisa interna não alcançou imprensa de negócios (rede bloqueada). As 'leituras nossas' são interpretação editorial. Não existe link público de inscrição."
+ ]
+}
