@@ -1,0 +1,143 @@
+{
+ "numero": "15",
+ "data_iso": "2026-12-29",
+ "data_pt": "29 de dezembro de 2026",
+ "tagline_header": "Antes de colocar dado da empresa em IA, descubra por quanto tempo ele fica guardado.",
+ "subjects": [
+  "Quanto tempo o Claude guarda o dado da sua empresa",
+  "Retenção de dados no Claude Opus 5.6: o que conferir",
+  "Antes de usar IA com dado sensível, faça este checklist"
+ ],
+ "preheaders": [
+  "Retenção de 30 dias, retenção zero e uma regra de uso de IA testada na prática.",
+  "Exercício de 20 minutos: classifique os dados que sua equipe cola em IA"
+ ],
+ "SUBJECT_SEND": "Quanto tempo o Claude guarda o dado da sua empresa",
+ "abertura": "A pergunta da semana: **antes de alguém colar contrato, dado de cliente ou número financeiro num chat de IA, a empresa sabe por quanto tempo esse dado fica guardado e quem aprovou o uso?** Três publicações de 21 e 22/12 tocam nisso. Nesta edição não há vagas: a coleta automática não alcançou as fontes (0 vagas).",
+ "news": [
+  {
+   "h": "Claude Opus 5.6: retenção de 30 dias, ou zero, conforme o contrato 🔐",
+   "date": "21 de dezembro de 2026 (atualizada em 22/12)",
+   "src": "Claude (Anthropic), changelog",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "p": [
+    "A Anthropic publicou as regras de retenção de dados do Opus 5.6. Nos planos de consumo (Free, Pro, Max e Ultra, inclusive no Claude Code), **não há mudança**. Para clientes que usam o modelo por contratação própria (self-serve), os dados ficam armazenados por **30 dias** e depois são excluídos, salvo casos limitados.",
+    "Clientes enterprise podem usar o modelo com Zero Data Retention (ZDR), e empresas sem equipe de conta podem pedir ZDR pelo Verification Portal. Há também o Enterprise Frontier Safeguards, em que o cliente criptografa e guarda os próprios dados; a página diz que nem a equipe da Anthropic nem a do provedor de nuvem acessa entradas e saídas. A Anthropic recomenda começar a implementação, mas a página diz que não é obrigatório para o Opus 5.6.",
+    "A justificativa declarada é identificar ataques que se espalham por várias sessões. A página afirma que a Anthropic não treina modelos com dados de clientes comerciais sem permissão explícita. **Leitura crítica (conteúdo de fornecedor):** é a descrição da política pela própria empresa; a página não traz auditoria externa.",
+    "**Para aplicar:** descubra qual contrato a sua empresa usa e registre por escrito qual retenção vale para cada tipo de dado que a equipe cola em IA."
+   ],
+   "tag": "IA E PROCESSOS",
+   "tldr": "",
+   "curto": "30 dias no self-serve; ZDR para enterprise; consumo sem mudança",
+   "capa": "O dado colado no chat fica guardado por quanto tempo?"
+  },
+  {
+   "h": "Projetos do Claude agora trocam mensagens entre si 🧩",
+   "date": "22 de dezembro de 2026",
+   "src": "Claude (Anthropic), changelog",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "p": [
+    "Um projeto do Claude agora pode enviar mensagens a outros projetos e receber respostas. O recurso está em **beta**, nos planos Pro, Max e Ultra, e somente nos aplicativos do Claude.",
+    "Na primeira vez que um projeto escreve para outro, o Claude pede autorização, com as opções 'Allow once' e 'Always allow'. A página diz que é possível desativar a troca de mensagens nas configurações de cada projeto e avisa que o recurso pode mudar durante o beta. Ela não informa se vem ativado por padrão nem data de disponibilidade geral.",
+    "**Leitura nossa:** quem separa projetos por área (financeiro, operação, qualidade) passa a ter informação cruzando entre eles. Isso é útil, mas a pergunta de processo é a de sempre: quem pode ver o quê, e quem responde pelo resultado. **Para aplicar:** antes de liberar 'Always allow', defina quais projetos podem conversar entre si."
+   ],
+   "tag": "AUTOMAÇÃO",
+   "tldr": "",
+   "curto": "projetos trocam mensagens; beta; Pro, Max e Ultra",
+   "capa": "Projeto conversa com projeto. Quem definiu o limite?"
+  },
+  {
+   "h": "Anthropic testou um 'limite de velocidade' na própria IA por 14 dias ⏱️",
+   "date": "21 de dezembro de 2026",
+   "src": "Anthropic, anthropic.com/news",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "p": [
+    "A Anthropic descreveu um piloto interno: durante 14 dias, seu modelo mais novo podia ser usado em trabalho de segurança, mas não em pesquisa de capacidades (como buscar ganhos de eficiência computacional e acelerar o treinamento). A política entrou em vigor em 4 de dezembro.",
+    "Segundo a empresa, cerca de **0,3%** do uso do novo modelo foi para trabalho de capacidades, contra cerca de **12%** do modelo anterior nos primeiros 14 dias, uma redução de cerca de 98%. A regra de não usar em treinamento os resultados de trabalhos permitidos foi suspensa, porque, nas palavras da empresa, não conseguia aplicá-la com confiabilidade.",
+    "O que interessa a quem trabalha com processos é o desenho do controle: funcionários atestavam que não usariam o modelo nos trabalhos pausados antes de acessar projetos; uma equipe pequena respondia dúvidas (mais de 95% em até 24 horas) e decidia casos ambíguos; grupos de agentes de IA buscavam trabalhos fora da política. **Leitura crítica (conteúdo de fornecedor):** os números são medições da própria empresa.",
+    "**Para aplicar:** regra escrita, atestação antes do acesso, um dono que decide casos ambíguos e uma segunda camada de monitoramento servem de modelo para a política de uso de IA da sua área."
+   ],
+   "tag": "INDICADORES",
+   "tldr": "",
+   "curto": "regra testada 14 dias; uso caiu de ~12% para ~0,3%",
+   "capa": "Uma regra de uso de IA com atestação, dono e monitoramento."
+  }
+ ],
+ "radar": [
+  [
+   "Modelos",
+   "desde 21/12, no Claude Duet dá para escolher modelo e nível de esforço nas Configurações; vale para Pro, Max e Ultra e, no Team, quando a organização permitir.",
+   "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+  ],
+  [
+   "Claude Code",
+   "o recurso experimental advisor, que consulta um segundo modelo, será desativado por padrão a partir de 5 de janeiro de 2027; dá para reativar temporariamente por variável de ambiente e, ativo, as chamadas contam no limite ou são cobradas.",
+   "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+  ],
+  [
+   "Custo de IA",
+   "o plugin session-report, do marketplace oficial da Anthropic, lê o histórico local do Claude Code e gera um relatório HTML com tokens, cache e os prompts mais caros.",
+   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/session-report/skills/session-report/SKILL.md"
+  ],
+  [
+   "Versão",
+   "a versão mais recente do Claude Code na pesquisa interna é a v2.1.358, de 24/12, com ajuste técnico de modo automático no Git Bash do Windows (link não aberto; conforme pesquisa interna).",
+   "https://github.com/anthropics/claude-code/releases"
+  ]
+ ],
+ "aplique": {
+  "title": "Classifique os dados que sua equipe cola em IA",
+  "problema": "ninguém sabe quais dados podem ir para uma ferramenta de IA e por quanto tempo o fornecedor os guarda.",
+  "passos": [
+    "Liste os tipos de dado que a equipe usa em IA hoje (contratos, dados de cliente, números financeiros, texto interno) e marque o nível de sensibilidade de cada um.",
+    "Para cada ferramenta de IA em uso, registre o plano contratado e a regra de retenção que vale para ele, consultando a página oficial do fornecedor ou a TI.",
+    "Cruze as duas listas: o que pode ir, o que só vai com retenção zero e o que não vai. Defina um responsável por aprovar exceções."
+  ],
+  "ferramenta": "uma planilha com as colunas: tipo de dado, sensibilidade, ferramenta, plano, retenção, permitido (sim/não/com condição), responsável.",
+  "duracao": "20 minutos para uma equipe.",
+  "resultado": "uma regra simples e escrita de o que pode entrar em cada ferramenta de IA."
+ },
+ "pausa": {
+  "cenario": "uma analista quer colar um contrato de cliente num chat de IA para resumir, e a ferramenta foi contratada por conta própria, sem passar pela TI.",
+  "pergunta": "o que você faz primeiro?",
+  "opts": [
+   [
+    "A",
+    "Deixa colar: é só um resumo.",
+    "Deixar"
+   ],
+   [
+    "B",
+    "Confere o plano contratado, a retenção e a classificação do dado antes de liberar.",
+    "Conferir regra"
+   ],
+   [
+    "C",
+    "Proíbe qualquer uso de IA.",
+    "Proibir"
+   ]
+  ],
+  "palpite": "B. Sem saber plano e retenção, a decisão é um palpite."
+ },
+ "ferramenta": {
+  "nome": "plugin session-report (anthropics/claude-plugins-official)",
+  "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/session-report/skills/session-report/SKILL.md",
+  "oque": "instrução pública (SKILL.md) que gera um relatório HTML do uso do Claude Code: tokens, cache, subagentes, skills e prompts mais caros, com de 3 a 5 achados e sugestões. Lê só o histórico local, por padrão dos últimos 7 dias. Gratuita para ler; a licença não aparece na página aberta.",
+  "problema": "",
+  "uso": "rodar sobre a última semana de uso e discutir com a equipe os achados de custo.",
+  "limitacao": "serve para quem usa Claude Code; os achados são pontos de partida e precisam ser validados por quem conhece o trabalho.",
+  "exemplo": ""
+ },
+ "salvar": [],
+ "pergunta": "Que tipo de dado da sua área ainda é colado em ferramentas de IA sem que ninguém tenha dito se pode?",
+ "fechamento": "Foi útil? responda com sua opinião ou encaminhe para alguém.",
+ "pend": [
+  "Notícias vêm da pesquisa diária do Invicta-OS (21 a 27/12). Abertos por WebFetch e conferidos: changelog de retenção do Opus 5.6, Projects can message each other, anthropic.com/news (limite de velocidade), Duet, advisor e o SKILL.md do session-report.",
+  "Nenhuma citação literal em aspas foi usada.",
+  "Radar 'Versão' (Claude Code v2.1.358): link não aberto; fato conforme pesquisa interna.",
+  "Ferramenta: a página no github.com abriu por WebFetch, mas curl devolve 403 do proxy nesta rede, então o status 200 não foi conferido por curl. Licença não aparece na página aberta.",
+  "Vagas: 0. A coleta (Gupy, Vagas.com e LinkedIn) falhou por bloqueio de rede do ambiente e o vagas.json do repo tinha 7 dias; nenhuma vaga foi inventada.",
+  "Notícias 1 a 3 são conteúdo de fornecedor, tratadas como leitura crítica; os números do piloto são medições da própria Anthropic.",
+  "Link do Admin API (matrículas do Claude Academy) devolveu 404 e foi descartado. Sem pauta datada de BPM/Lean e sem eventos futuros nesta semana; a pesquisa interna não alcançou imprensa de negócios (rede bloqueada). As 'leituras nossas' são interpretação editorial. Não existe link público de inscrição."
+ ]
+}
